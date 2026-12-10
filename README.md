@@ -38,4 +38,4 @@ The leading-edge flaps are not currently implemented in the aerodynamic model. T
 ## References
 
 NASA F-16 aerodynamic technical documentation was used as the foundation for the aerodynamic model.
-https://ntrs.nasa.gov/api/citations/19800005879/downloads/19800005879.pdf?utm_source=chatgpt.com 
+https://ntrs.nasa.gov/api/citations/19800005879/downloads/19800005879.pdf
